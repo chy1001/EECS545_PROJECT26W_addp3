@@ -1,0 +1,47 @@
+[
+  {
+    "arxiv_id": "2603.10913",
+    "title": "LLM2Vec-Gen: Generative Embeddings from Large Language Models",
+    "original_abstract": "LLM-based text embedders typically encode the semantic content of their input. However, embedding tasks require mapping diverse inputs to similar outputs. Typically, this input-output is addressed by training embedding models with paired data using contrastive learning. In this work, we propose a novel self-supervised approach, LLM2Vec-Gen, which adopts a different paradigm: rather than encoding the input, we learn to represent the model's potential response. Specifically, we add trainable speci",
+    "cleaned_text": "llm-based text embedders typically encode semantic content input however embedding tasks require mapping diverse inputs similar outputs typically input-output addressed training embedding models paired data using contrastive learning work propose novel self-supervised approach llm2vec-gen adopts different paradigm rather encoding input learn represent model's potential response specifically add trainable special tokens llm's vocabulary append input optimize represent llm's response fixed-length ",
+    "num_original_tokens": 202,
+    "num_cleaned_tokens": 133,
+    "num_chunks": 2
+  },
+  {
+    "arxiv_id": "2603.10910",
+    "title": "GLM-OCR Technical Report",
+    "original_abstract": "GLM-OCR is an efficient 0.9B-parameter compact multimodal model designed for real-world document understanding. It combines a 0.4B-parameter CogViT visual encoder with a 0.5B-parameter GLM language decoder, achieving a strong balance between computational efficiency and recognition performance. To address the inefficiency of standard autoregressive decoding in deterministic OCR tasks, GLM-OCR introduces a Multi-Token Prediction (MTP) mechanism that predicts multiple tokens per step, significantl",
+    "cleaned_text": "glm-ocr efficient 0.9b-parameter compact multimodal model designed real-world document understanding combines 0.4b-parameter cogvit visual encoder 0.5b-parameter glm language decoder achieving strong balance computational efficiency recognition performance address inefficiency standard autoregressive decoding deterministic ocr tasks glm-ocr introduces multi-token prediction mtp mechanism predicts multiple tokens per step significantly improving decoding throughput keeping memory overhead low sha",
+    "num_original_tokens": 140,
+    "num_cleaned_tokens": 104,
+    "num_chunks": 2
+  },
+  {
+    "arxiv_id": "2603.10877",
+    "title": "From Images to Words: Efficient Cross-Modal Knowledge Distillation to Language Models from Black-box Teachers",
+    "original_abstract": "Knowledge distillation (KD) methods are pivotal in compressing large pre-trained language models into smaller models, ensuring computational efficiency without significantly dropping performance. Traditional KD techniques assume homogeneity in modalities between the teacher (source) and the student (target) models. On the other hand, existing multimodal knowledge distillation methods require modality-specific pre-training of the teacher model, which is computationally infeasible in most cases. I",
+    "cleaned_text": "knowledge distillation kd methods pivotal compressing large pre-trained language models smaller models ensuring computational efficiency without significantly dropping performance traditional kd techniques assume homogeneity modalities teacher source student target models hand existing multimodal knowledge distillation methods require modality-specific pre-training teacher model computationally infeasible cases paper introduce armada efficient cross-modal knowledge distillation framework designe",
+    "num_original_tokens": 207,
+    "num_cleaned_tokens": 156,
+    "num_chunks": 2
+  },
+  {
+    "arxiv_id": "2603.10876",
+    "title": "An Extreme Multi-label Text Classification (XMTC) Library Dataset: What if we took \"Use of Practical AI in Digital Libraries\" seriously?",
+    "original_abstract": "Subject indexing is vital for discovery but hard to sustain at scale and across languages. We release a large bilingual (English/German) corpus of catalog records annotated with the Integrated Authority File (GND), plus a machine-actionable GND taxonomy. The resource enables ontology-aware multi-label classification, mapping text to authority terms, and agent-assisted cataloging with reproducible, authority-grounded evaluation. We provide a brief statistical profile and qualitative error analyse",
+    "cleaned_text": "subject indexing vital discovery hard sustain scale across languages release large bilingual english german corpus catalog records annotated integrated authority file gnd plus machine-actionable gnd taxonomy resource enables ontology-aware multi-label classification mapping text authority terms agent-assisted cataloging reproducible authority-grounded evaluation provide brief statistical profile qualitative error analyses three systems invite community assess accuracy usefulness transparency tow",
+    "num_original_tokens": 89,
+    "num_cleaned_tokens": 62,
+    "num_chunks": 1
+  },
+  {
+    "arxiv_id": "2603.10861",
+    "title": "SiDiaC-v.2.0: Sinhala Diachronic Corpus Version 2.0",
+    "original_abstract": "SiDiaC-v.2.0 is the largest comprehensive Sinhala Diachronic Corpus to date, covering a period from 1800 CE to 1955 CE in terms of publication dates, and a historical span from the 5th to the 20th century CE in terms of written dates. The corpus consists of 244k words across 185 literary works that underwent thorough filtering, preprocessing, and copyright compliance checks, followed by extensive post-processing. Additionally, a subset of 59 documents totalling 70k words was annotated based on t",
+    "cleaned_text": "sidiac-v.2.0 largest comprehensive sinhala diachronic corpus date covering period 1800 ce 1955 ce terms publication dates historical span 5th 20th century ce terms written dates corpus consists 244k words across 185 literary works underwent thorough filtering preprocessing copyright compliance checks followed extensive post-processing additionally subset 59 documents totalling 70k words annotated based written dates texts national library sri lanka selected sidiac-v.1.0 non-filtered list digitis",
+    "num_original_tokens": 236,
+    "num_cleaned_tokens": 155,
+    "num_chunks": 3
+  }
+]
